@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Login Page</title>
+        <style>
+            .back-ground{
+                 background-image: url("ntfweb2.jpg");
+            }
+        .page-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-container {
+    width: 300px;
+    padding: 20px;
+    background: rgb(175, 179, 190);
+    border-radius: 10px;
+}
+.login-input {
+    display: block;
+    margin: 10px auto;
+    width: 250px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+
+    outline: none;
+}
+button {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 30hv;
+     padding: 10px;
+}
+.main-heading{
+    color:rgb(7, 255, 52);
+    text-align: center;
+}
+        </style>
+        </head>
+        <body class="back-ground">
+            <h1 class="main-heading" >NTF Login Page</h1>
+            <div class="page-center">
+<div class="login-container">
+<h1 style="text-align: center; color: rgb(30, 25, 25);">Login<h2>
+    <h3 style="color: rgb(20, 18, 50); text-align:left;">User name <h3>
+    <input type="text" placeholder="Username"class="login-input" required><br>
+    <h3 style="color: rgb(20, 18, 50); text-align:left;">User name <h3>
+    <input type="password" placeholder="Password" class="login-input" id="passwords" required><br>
+    <button style="border-radius: 20px; text-align: center;" onclick="login()">Login</button>
+</div>
+            </div>
+        </body>
+<script>
+   
+    function login(){
+         let password = document.getElementById("passwords").value;
+if (password.length === 6 && !isNaN(password)) {
+} else {
+    alert("Password must contain 6 digit number only ");
+    return false;
+}
+        window.location.href="NTF.html";
+    }
+</script>
+</html>
